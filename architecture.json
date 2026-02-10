@@ -1,0 +1,160 @@
+{
+  "book_id": "feminist_wave_metafictional_love_mortality",
+  "title": "The Annotated Death of Sylvie Cartwright",
+  "tagline": "A woman discovers she's a character in her own story, and begins rewriting the ending.",
+  "target_words": 70000,
+  "actual_words": 67472,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Metafictional Consciousness",
+    "Love as Structural Engineering",
+    "Mortality as Narrative Device",
+    "Feminist Revision of Tragedy"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "In Which Our Heroine Suffers a Temporary, Yet Instructive, Setback",
+      "words": 2800
+    },
+    {
+      "ch": 2,
+      "title": "The Voice in the Margin",
+      "words": 2750
+    },
+    {
+      "ch": 3,
+      "title": "A Return, With Footnotes",
+      "words": 2650
+    },
+    {
+      "ch": 4,
+      "title": "The Architect of Grief",
+      "words": 2900
+    },
+    {
+      "ch": 5,
+      "title": "Deconstructing the Diagnosis",
+      "words": 3100
+    },
+    {
+      "ch": 6,
+      "title": "Leo's Cantilevered Heart",
+      "words": 2850
+    },
+    {
+      "ch": 7,
+      "title": "Mother's Ferns as Ephemera",
+      "words": 2700
+    },
+    {
+      "ch": 8,
+      "title": "The Second Death: A Plot Hole",
+      "words": 2950
+    },
+    {
+      "ch": 9,
+      "title": "Negotiating With the Narrator",
+      "words": 3200
+    },
+    {
+      "ch": 10,
+      "title": "Thesis as Survival Manual",
+      "words": 3100
+    },
+    {
+      "ch": 11,
+      "title": "Bridges That Might Hold",
+      "words": 2800
+    },
+    {
+      "ch": 12,
+      "title": "An Interlude of Lemon Curd",
+      "words": 2600
+    },
+    {
+      "ch": 13,
+      "title": "The Third Death: A Revision",
+      "words": 3000
+    },
+    {
+      "ch": 14,
+      "title": "Cataloguing the Author's Tics",
+      "words": 2750
+    },
+    {
+      "ch": 15,
+      "title": "When the Text Rebels",
+      "words": 2900
+    },
+    {
+      "ch": 16,
+      "title": "The Oncology Ward as Setting",
+      "words": 3100
+    },
+    {
+      "ch": 17,
+      "title": "A Kiss in Present Tense",
+      "words": 2650
+    },
+    {
+      "ch": 18,
+      "title": "The Fourth Death: A Choice",
+      "words": 2950
+    },
+    {
+      "ch": 19,
+      "title": "Editing the Mother Character",
+      "words": 2800
+    },
+    {
+      "ch": 20,
+      "title": "The Engineer Reads the Blueprint",
+      "words": 2700
+    },
+    {
+      "ch": 21,
+      "title": "Breaking the Fourth Wall, Literally",
+      "words": 3200
+    },
+    {
+      "ch": 22,
+      "title": "The Fifth Death: A Collaboration",
+      "words": 3100
+    },
+    {
+      "ch": 23,
+      "title": "Writing the After",
+      "words": 2850
+    },
+    {
+      "ch": 24,
+      "title": "The Pie is Never Just the Pie",
+      "words": 2750
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a character becomes aware of a 'narrative voice' commenting on their life during a mundane moment",
+      "Create a dialogue where two lovers argue about the 'structural integrity' of their relationship using metaphors from their professions",
+      "Write a chapter where the protagonist attempts to 'edit' a painful memory as if it were a manuscript",
+      "Compose a metafictional interlude where the 'author' and 'character' negotiate the terms of a tragedy"
+    ],
+    "technical": [
+      "Build a web app that lets users 'annotate' their own life events with narrative commentary (like Sylvie's voice)",
+      "Create a generative text tool that rewrites personal memories in different literary genres or narrative voices"
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Margaret Atwood",
+      "Italo Calvino",
+      "Joan Didion",
+      "Katherine Dunn"
+    ]
+  },
+  "cover_prompt": "A woman stands at a large, leaded-glass window, her hand pressed against the pane as she observes the intricate, glowing narrative threads of her own life story being woven and unwoven in the cityscape below, her reflection superimposed over the metaphysical architecture of plotlines and fate, [Detailed Scene & Context: in a vast, timeless library-study that is also deconstructing, with bookshelves fading into draftsman's blueprints and structural diagrams of love and loss, scattered annotations and redactions floating in the air around her], [Artistic Style & Medium: in the atmospheric, symbolic, and psychologically dense style of Remedios Varo, blended with the precise architectural melancholy of Edward Hopper and the fluid, metaphysical quality of modern symbolic realism], [Composition & Camera: book cover framing, a centered and intimate portrait composition that pulls the viewer into her perspective, with a dramatic low angle looking up at her as both subject and author, the window framing a dual reality], [Lighting & Color Palette: dramatic chiaroscuro lighting with a single source illuminating her face, casting long, narrative shadows, within a color palette of deep indigo, burnt umber, warm parchment, and accents of luminous gold and urgent crimson for the annotated edits], masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
